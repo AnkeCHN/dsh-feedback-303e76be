@@ -1,0 +1,3413 @@
+{
+ "note": "Frame index of original damaged log backup (no conversation text included).",
+ "fileBytes": 398104,
+ "frameCount": 249,
+ "sha256": "db2404804c4b2b407ccf109894cd779fedfad3a67dcb7144f78be86121b51c23",
+ "frames": [
+  {
+   "frame": 0,
+   "byteStart": 0,
+   "byteEnd": 426,
+   "bytes": 426,
+   "eventCount": 3,
+   "seqStart": 511,
+   "seqEnd": 513,
+   "eventTypes": [
+    "agent/inbox/spliced",
+    "turn/start",
+    "agent/inbox/spliced"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 1,
+   "byteStart": 426,
+   "byteEnd": 15294,
+   "bytes": 14868,
+   "eventCount": 6,
+   "seqStart": 514,
+   "seqEnd": 519,
+   "eventTypes": [
+    "step/start",
+    "user/message",
+    "user/message",
+    "user/message",
+    "user/message",
+    "request/header"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 2,
+   "byteStart": 15294,
+   "byteEnd": 15806,
+   "bytes": 512,
+   "eventCount": 3,
+   "seqStart": 520,
+   "seqEnd": 522,
+   "eventTypes": [
+    "assistant/attempt",
+    "step/end",
+    "turn/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 3,
+   "byteStart": 15806,
+   "byteEnd": 15921,
+   "bytes": 115,
+   "eventCount": 1,
+   "seqStart": 523,
+   "seqEnd": 523,
+   "eventTypes": [
+    "model/selection"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 4,
+   "byteStart": 15921,
+   "byteEnd": 16237,
+   "bytes": 316,
+   "eventCount": 3,
+   "seqStart": 524,
+   "seqEnd": 526,
+   "eventTypes": [
+    "agent/inbox/spliced",
+    "turn/start",
+    "agent/inbox/spliced"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 5,
+   "byteStart": 16237,
+   "byteEnd": 30499,
+   "bytes": 14262,
+   "eventCount": 6,
+   "seqStart": 527,
+   "seqEnd": 532,
+   "eventTypes": [
+    "step/start",
+    "system/message",
+    "user/message",
+    "user/message",
+    "request/header",
+    "request/context"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 6,
+   "byteStart": 30499,
+   "byteEnd": 30665,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 533,
+   "seqEnd": 533,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 7,
+   "byteStart": 30665,
+   "byteEnd": 33108,
+   "bytes": 2443,
+   "eventCount": 2,
+   "seqStart": 534,
+   "seqEnd": 535,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 8,
+   "byteStart": 33108,
+   "byteEnd": 33670,
+   "bytes": 562,
+   "eventCount": 1,
+   "seqStart": 536,
+   "seqEnd": 536,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 9,
+   "byteStart": 33670,
+   "byteEnd": 34671,
+   "bytes": 1001,
+   "eventCount": 3,
+   "seqStart": 537,
+   "seqEnd": 539,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 10,
+   "byteStart": 34671,
+   "byteEnd": 34760,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 540,
+   "seqEnd": 540,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 11,
+   "byteStart": 34760,
+   "byteEnd": 34925,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 541,
+   "seqEnd": 541,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 12,
+   "byteStart": 34925,
+   "byteEnd": 37589,
+   "bytes": 2664,
+   "eventCount": 2,
+   "seqStart": 542,
+   "seqEnd": 543,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 13,
+   "byteStart": 37589,
+   "byteEnd": 38476,
+   "bytes": 887,
+   "eventCount": 1,
+   "seqStart": 544,
+   "seqEnd": 544,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 14,
+   "byteStart": 38476,
+   "byteEnd": 43020,
+   "bytes": 4544,
+   "eventCount": 3,
+   "seqStart": 545,
+   "seqEnd": 547,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 15,
+   "byteStart": 43020,
+   "byteEnd": 43108,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 548,
+   "seqEnd": 548,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 16,
+   "byteStart": 43108,
+   "byteEnd": 43273,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 549,
+   "seqEnd": 549,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 17,
+   "byteStart": 43273,
+   "byteEnd": 46541,
+   "bytes": 3268,
+   "eventCount": 2,
+   "seqStart": 550,
+   "seqEnd": 551,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 18,
+   "byteStart": 46541,
+   "byteEnd": 47563,
+   "bytes": 1022,
+   "eventCount": 1,
+   "seqStart": 552,
+   "seqEnd": 552,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 19,
+   "byteStart": 47563,
+   "byteEnd": 48902,
+   "bytes": 1339,
+   "eventCount": 3,
+   "seqStart": 553,
+   "seqEnd": 555,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 20,
+   "byteStart": 48902,
+   "byteEnd": 48991,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 556,
+   "seqEnd": 556,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 21,
+   "byteStart": 48991,
+   "byteEnd": 49156,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 557,
+   "seqEnd": 557,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 22,
+   "byteStart": 49156,
+   "byteEnd": 52819,
+   "bytes": 3663,
+   "eventCount": 2,
+   "seqStart": 558,
+   "seqEnd": 559,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 23,
+   "byteStart": 52819,
+   "byteEnd": 54108,
+   "bytes": 1289,
+   "eventCount": 1,
+   "seqStart": 560,
+   "seqEnd": 560,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 24,
+   "byteStart": 54108,
+   "byteEnd": 58004,
+   "bytes": 3896,
+   "eventCount": 3,
+   "seqStart": 561,
+   "seqEnd": 563,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 25,
+   "byteStart": 58004,
+   "byteEnd": 58092,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 564,
+   "seqEnd": 564,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 26,
+   "byteStart": 58092,
+   "byteEnd": 58256,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 565,
+   "seqEnd": 565,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 27,
+   "byteStart": 58256,
+   "byteEnd": 63659,
+   "bytes": 5403,
+   "eventCount": 2,
+   "seqStart": 566,
+   "seqEnd": 567,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 28,
+   "byteStart": 63659,
+   "byteEnd": 64894,
+   "bytes": 1235,
+   "eventCount": 1,
+   "seqStart": 568,
+   "seqEnd": 568,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 29,
+   "byteStart": 64894,
+   "byteEnd": 73318,
+   "bytes": 8424,
+   "eventCount": 3,
+   "seqStart": 569,
+   "seqEnd": 571,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 30,
+   "byteStart": 73318,
+   "byteEnd": 73407,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 572,
+   "seqEnd": 572,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 31,
+   "byteStart": 73407,
+   "byteEnd": 73572,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 573,
+   "seqEnd": 573,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 32,
+   "byteStart": 73572,
+   "byteEnd": 79543,
+   "bytes": 5971,
+   "eventCount": 2,
+   "seqStart": 574,
+   "seqEnd": 575,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 33,
+   "byteStart": 79543,
+   "byteEnd": 80567,
+   "bytes": 1024,
+   "eventCount": 1,
+   "seqStart": 576,
+   "seqEnd": 576,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 34,
+   "byteStart": 80567,
+   "byteEnd": 84195,
+   "bytes": 3628,
+   "eventCount": 3,
+   "seqStart": 577,
+   "seqEnd": 579,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 35,
+   "byteStart": 84195,
+   "byteEnd": 84283,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 580,
+   "seqEnd": 580,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 36,
+   "byteStart": 84283,
+   "byteEnd": 84448,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 581,
+   "seqEnd": 581,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 37,
+   "byteStart": 84448,
+   "byteEnd": 85594,
+   "bytes": 1146,
+   "eventCount": 2,
+   "seqStart": 582,
+   "seqEnd": 583,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 38,
+   "byteStart": 85594,
+   "byteEnd": 86684,
+   "bytes": 1090,
+   "eventCount": 2,
+   "seqStart": 584,
+   "seqEnd": 585,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 39,
+   "byteStart": 86684,
+   "byteEnd": 86773,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 586,
+   "seqEnd": 586,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 40,
+   "byteStart": 86773,
+   "byteEnd": 86937,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 587,
+   "seqEnd": 587,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 41,
+   "byteStart": 86937,
+   "byteEnd": 89868,
+   "bytes": 2931,
+   "eventCount": 2,
+   "seqStart": 588,
+   "seqEnd": 589,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 42,
+   "byteStart": 89868,
+   "byteEnd": 90390,
+   "bytes": 522,
+   "eventCount": 1,
+   "seqStart": 590,
+   "seqEnd": 590,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 43,
+   "byteStart": 90390,
+   "byteEnd": 91251,
+   "bytes": 861,
+   "eventCount": 3,
+   "seqStart": 591,
+   "seqEnd": 593,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 44,
+   "byteStart": 91251,
+   "byteEnd": 91339,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 594,
+   "seqEnd": 594,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 45,
+   "byteStart": 91339,
+   "byteEnd": 91503,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 595,
+   "seqEnd": 595,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 46,
+   "byteStart": 91503,
+   "byteEnd": 95097,
+   "bytes": 3594,
+   "eventCount": 2,
+   "seqStart": 596,
+   "seqEnd": 597,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 47,
+   "byteStart": 95097,
+   "byteEnd": 96165,
+   "bytes": 1068,
+   "eventCount": 1,
+   "seqStart": 598,
+   "seqEnd": 598,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 48,
+   "byteStart": 96165,
+   "byteEnd": 98722,
+   "bytes": 2557,
+   "eventCount": 3,
+   "seqStart": 599,
+   "seqEnd": 601,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 49,
+   "byteStart": 98722,
+   "byteEnd": 98812,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 602,
+   "seqEnd": 602,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 50,
+   "byteStart": 98812,
+   "byteEnd": 98977,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 603,
+   "seqEnd": 603,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 51,
+   "byteStart": 98977,
+   "byteEnd": 100227,
+   "bytes": 1250,
+   "eventCount": 2,
+   "seqStart": 604,
+   "seqEnd": 605,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 52,
+   "byteStart": 100227,
+   "byteEnd": 100540,
+   "bytes": 313,
+   "eventCount": 2,
+   "seqStart": 606,
+   "seqEnd": 607,
+   "eventTypes": [
+    "tool/call",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 53,
+   "byteStart": 100540,
+   "byteEnd": 111698,
+   "bytes": 11158,
+   "eventCount": 4,
+   "seqStart": 608,
+   "seqEnd": 611,
+   "eventTypes": [
+    "tool/result",
+    "tool/result",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 54,
+   "byteStart": 111698,
+   "byteEnd": 111788,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 612,
+   "seqEnd": 612,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 55,
+   "byteStart": 111788,
+   "byteEnd": 111952,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 613,
+   "seqEnd": 613,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 56,
+   "byteStart": 111952,
+   "byteEnd": 114383,
+   "bytes": 2431,
+   "eventCount": 2,
+   "seqStart": 614,
+   "seqEnd": 615,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 57,
+   "byteStart": 114383,
+   "byteEnd": 114739,
+   "bytes": 356,
+   "eventCount": 2,
+   "seqStart": 616,
+   "seqEnd": 617,
+   "eventTypes": [
+    "tool/call",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 58,
+   "byteStart": 114739,
+   "byteEnd": 120357,
+   "bytes": 5618,
+   "eventCount": 2,
+   "seqStart": 618,
+   "seqEnd": 619,
+   "eventTypes": [
+    "tool/result",
+    "tool/result"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 59,
+   "byteStart": 120357,
+   "byteEnd": 121846,
+   "bytes": 1489,
+   "eventCount": 2,
+   "seqStart": 620,
+   "seqEnd": 621,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 60,
+   "byteStart": 121846,
+   "byteEnd": 121936,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 622,
+   "seqEnd": 622,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 61,
+   "byteStart": 121936,
+   "byteEnd": 122101,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 623,
+   "seqEnd": 623,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 62,
+   "byteStart": 122101,
+   "byteEnd": 123390,
+   "bytes": 1289,
+   "eventCount": 2,
+   "seqStart": 624,
+   "seqEnd": 625,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 63,
+   "byteStart": 123390,
+   "byteEnd": 123705,
+   "bytes": 315,
+   "eventCount": 2,
+   "seqStart": 626,
+   "seqEnd": 627,
+   "eventTypes": [
+    "tool/call",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 64,
+   "byteStart": 123705,
+   "byteEnd": 130152,
+   "bytes": 6447,
+   "eventCount": 4,
+   "seqStart": 628,
+   "seqEnd": 631,
+   "eventTypes": [
+    "tool/result",
+    "tool/result",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 65,
+   "byteStart": 130152,
+   "byteEnd": 130240,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 632,
+   "seqEnd": 632,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 66,
+   "byteStart": 130240,
+   "byteEnd": 130404,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 633,
+   "seqEnd": 633,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 67,
+   "byteStart": 130404,
+   "byteEnd": 135277,
+   "bytes": 4873,
+   "eventCount": 2,
+   "seqStart": 634,
+   "seqEnd": 635,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 68,
+   "byteStart": 135277,
+   "byteEnd": 136068,
+   "bytes": 791,
+   "eventCount": 1,
+   "seqStart": 636,
+   "seqEnd": 636,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 69,
+   "byteStart": 136068,
+   "byteEnd": 140926,
+   "bytes": 4858,
+   "eventCount": 3,
+   "seqStart": 637,
+   "seqEnd": 639,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 70,
+   "byteStart": 140926,
+   "byteEnd": 141014,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 640,
+   "seqEnd": 640,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 71,
+   "byteStart": 141014,
+   "byteEnd": 141179,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 641,
+   "seqEnd": 641,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 72,
+   "byteStart": 141179,
+   "byteEnd": 155804,
+   "bytes": 14625,
+   "eventCount": 2,
+   "seqStart": 642,
+   "seqEnd": 643,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 73,
+   "byteStart": 155804,
+   "byteEnd": 156293,
+   "bytes": 489,
+   "eventCount": 1,
+   "seqStart": 644,
+   "seqEnd": 644,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 74,
+   "byteStart": 156293,
+   "byteEnd": 157095,
+   "bytes": 802,
+   "eventCount": 3,
+   "seqStart": 645,
+   "seqEnd": 647,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 75,
+   "byteStart": 157095,
+   "byteEnd": 157185,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 648,
+   "seqEnd": 648,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 76,
+   "byteStart": 157185,
+   "byteEnd": 157349,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 649,
+   "seqEnd": 649,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 77,
+   "byteStart": 157349,
+   "byteEnd": 168777,
+   "bytes": 11428,
+   "eventCount": 3,
+   "seqStart": 650,
+   "seqEnd": 652,
+   "eventTypes": [
+    "assistant/message",
+    "step/end",
+    "turn/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 78,
+   "byteStart": 168777,
+   "byteEnd": 169124,
+   "bytes": 347,
+   "eventCount": 3,
+   "seqStart": 653,
+   "seqEnd": 655,
+   "eventTypes": [
+    "agent/inbox/spliced",
+    "turn/start",
+    "agent/inbox/spliced"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 79,
+   "byteStart": 169124,
+   "byteEnd": 169430,
+   "bytes": 306,
+   "eventCount": 2,
+   "seqStart": 656,
+   "seqEnd": 657,
+   "eventTypes": [
+    "step/start",
+    "user/message"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 80,
+   "byteStart": 169430,
+   "byteEnd": 169595,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 658,
+   "seqEnd": 658,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 81,
+   "byteStart": 169595,
+   "byteEnd": 172339,
+   "bytes": 2744,
+   "eventCount": 2,
+   "seqStart": 659,
+   "seqEnd": 660,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 82,
+   "byteStart": 172339,
+   "byteEnd": 174108,
+   "bytes": 1769,
+   "eventCount": 2,
+   "seqStart": 661,
+   "seqEnd": 662,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 83,
+   "byteStart": 174108,
+   "byteEnd": 174197,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 663,
+   "seqEnd": 663,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 84,
+   "byteStart": 174197,
+   "byteEnd": 174361,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 664,
+   "seqEnd": 664,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 85,
+   "byteStart": 174361,
+   "byteEnd": 175469,
+   "bytes": 1108,
+   "eventCount": 2,
+   "seqStart": 665,
+   "seqEnd": 666,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 86,
+   "byteStart": 175469,
+   "byteEnd": 175926,
+   "bytes": 457,
+   "eventCount": 2,
+   "seqStart": 667,
+   "seqEnd": 668,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 87,
+   "byteStart": 175926,
+   "byteEnd": 176012,
+   "bytes": 86,
+   "eventCount": 1,
+   "seqStart": 669,
+   "seqEnd": 669,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 88,
+   "byteStart": 176012,
+   "byteEnd": 176179,
+   "bytes": 167,
+   "eventCount": 1,
+   "seqStart": 670,
+   "seqEnd": 670,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 89,
+   "byteStart": 176179,
+   "byteEnd": 177191,
+   "bytes": 1012,
+   "eventCount": 2,
+   "seqStart": 671,
+   "seqEnd": 672,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 90,
+   "byteStart": 177191,
+   "byteEnd": 177658,
+   "bytes": 467,
+   "eventCount": 2,
+   "seqStart": 673,
+   "seqEnd": 674,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 91,
+   "byteStart": 177658,
+   "byteEnd": 177746,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 675,
+   "seqEnd": 675,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 92,
+   "byteStart": 177746,
+   "byteEnd": 177912,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 676,
+   "seqEnd": 676,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 93,
+   "byteStart": 177912,
+   "byteEnd": 179132,
+   "bytes": 1220,
+   "eventCount": 2,
+   "seqStart": 677,
+   "seqEnd": 678,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 94,
+   "byteStart": 179132,
+   "byteEnd": 189319,
+   "bytes": 10187,
+   "eventCount": 2,
+   "seqStart": 679,
+   "seqEnd": 680,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 95,
+   "byteStart": 189319,
+   "byteEnd": 189406,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 681,
+   "seqEnd": 681,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 96,
+   "byteStart": 189406,
+   "byteEnd": 189570,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 682,
+   "seqEnd": 682,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 97,
+   "byteStart": 189570,
+   "byteEnd": 191327,
+   "bytes": 1757,
+   "eventCount": 2,
+   "seqStart": 683,
+   "seqEnd": 684,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 98,
+   "byteStart": 191327,
+   "byteEnd": 191651,
+   "bytes": 324,
+   "eventCount": 2,
+   "seqStart": 685,
+   "seqEnd": 686,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 99,
+   "byteStart": 191651,
+   "byteEnd": 191738,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 687,
+   "seqEnd": 687,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 100,
+   "byteStart": 191738,
+   "byteEnd": 191903,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 688,
+   "seqEnd": 688,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 101,
+   "byteStart": 191903,
+   "byteEnd": 197110,
+   "bytes": 5207,
+   "eventCount": 2,
+   "seqStart": 689,
+   "seqEnd": 690,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 102,
+   "byteStart": 197110,
+   "byteEnd": 197555,
+   "bytes": 445,
+   "eventCount": 2,
+   "seqStart": 691,
+   "seqEnd": 692,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 103,
+   "byteStart": 197555,
+   "byteEnd": 197642,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 693,
+   "seqEnd": 693,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 104,
+   "byteStart": 197642,
+   "byteEnd": 197807,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 694,
+   "seqEnd": 694,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 105,
+   "byteStart": 197807,
+   "byteEnd": 200072,
+   "bytes": 2265,
+   "eventCount": 2,
+   "seqStart": 695,
+   "seqEnd": 696,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 106,
+   "byteStart": 200072,
+   "byteEnd": 200466,
+   "bytes": 394,
+   "eventCount": 1,
+   "seqStart": 697,
+   "seqEnd": 697,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 107,
+   "byteStart": 200466,
+   "byteEnd": 201852,
+   "bytes": 1386,
+   "eventCount": 3,
+   "seqStart": 698,
+   "seqEnd": 700,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 108,
+   "byteStart": 201852,
+   "byteEnd": 201939,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 701,
+   "seqEnd": 701,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 109,
+   "byteStart": 201939,
+   "byteEnd": 202104,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 702,
+   "seqEnd": 702,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 110,
+   "byteStart": 202104,
+   "byteEnd": 203550,
+   "bytes": 1446,
+   "eventCount": 2,
+   "seqStart": 703,
+   "seqEnd": 704,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 111,
+   "byteStart": 203550,
+   "byteEnd": 203891,
+   "bytes": 341,
+   "eventCount": 1,
+   "seqStart": 705,
+   "seqEnd": 705,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 112,
+   "byteStart": 203891,
+   "byteEnd": 204639,
+   "bytes": 748,
+   "eventCount": 3,
+   "seqStart": 706,
+   "seqEnd": 708,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 113,
+   "byteStart": 204639,
+   "byteEnd": 204726,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 709,
+   "seqEnd": 709,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 114,
+   "byteStart": 204726,
+   "byteEnd": 204892,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 710,
+   "seqEnd": 710,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 115,
+   "byteStart": 204892,
+   "byteEnd": 206273,
+   "bytes": 1381,
+   "eventCount": 2,
+   "seqStart": 711,
+   "seqEnd": 712,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 116,
+   "byteStart": 206273,
+   "byteEnd": 207633,
+   "bytes": 1360,
+   "eventCount": 2,
+   "seqStart": 713,
+   "seqEnd": 714,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 117,
+   "byteStart": 207633,
+   "byteEnd": 207722,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 715,
+   "seqEnd": 715,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 118,
+   "byteStart": 207722,
+   "byteEnd": 207887,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 716,
+   "seqEnd": 716,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 119,
+   "byteStart": 207887,
+   "byteEnd": 214546,
+   "bytes": 6659,
+   "eventCount": 2,
+   "seqStart": 717,
+   "seqEnd": 718,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 120,
+   "byteStart": 214546,
+   "byteEnd": 215637,
+   "bytes": 1091,
+   "eventCount": 1,
+   "seqStart": 719,
+   "seqEnd": 719,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 121,
+   "byteStart": 215637,
+   "byteEnd": 218161,
+   "bytes": 2524,
+   "eventCount": 3,
+   "seqStart": 720,
+   "seqEnd": 722,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 122,
+   "byteStart": 218161,
+   "byteEnd": 218250,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 723,
+   "seqEnd": 723,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 123,
+   "byteStart": 218250,
+   "byteEnd": 218415,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 724,
+   "seqEnd": 724,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 124,
+   "byteStart": 218415,
+   "byteEnd": 219947,
+   "bytes": 1532,
+   "eventCount": 2,
+   "seqStart": 725,
+   "seqEnd": 726,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 125,
+   "byteStart": 219947,
+   "byteEnd": 220250,
+   "bytes": 303,
+   "eventCount": 1,
+   "seqStart": 727,
+   "seqEnd": 727,
+   "eventTypes": [
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 126,
+   "byteStart": 220250,
+   "byteEnd": 223520,
+   "bytes": 3270,
+   "eventCount": 1,
+   "seqStart": 728,
+   "seqEnd": 728,
+   "eventTypes": [
+    "tool/result"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 127,
+   "byteStart": 223520,
+   "byteEnd": 224020,
+   "bytes": 500,
+   "eventCount": 2,
+   "seqStart": 729,
+   "seqEnd": 730,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 128,
+   "byteStart": 224020,
+   "byteEnd": 224110,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 731,
+   "seqEnd": 731,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 129,
+   "byteStart": 224110,
+   "byteEnd": 224276,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 732,
+   "seqEnd": 732,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 130,
+   "byteStart": 224276,
+   "byteEnd": 229941,
+   "bytes": 5665,
+   "eventCount": 2,
+   "seqStart": 733,
+   "seqEnd": 734,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 131,
+   "byteStart": 229941,
+   "byteEnd": 230371,
+   "bytes": 430,
+   "eventCount": 1,
+   "seqStart": 735,
+   "seqEnd": 735,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 132,
+   "byteStart": 230371,
+   "byteEnd": 231127,
+   "bytes": 756,
+   "eventCount": 3,
+   "seqStart": 736,
+   "seqEnd": 738,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 133,
+   "byteStart": 231127,
+   "byteEnd": 231216,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 739,
+   "seqEnd": 739,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 134,
+   "byteStart": 231216,
+   "byteEnd": 231380,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 740,
+   "seqEnd": 740,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 135,
+   "byteStart": 231380,
+   "byteEnd": 232837,
+   "bytes": 1457,
+   "eventCount": 2,
+   "seqStart": 741,
+   "seqEnd": 742,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 136,
+   "byteStart": 232837,
+   "byteEnd": 233387,
+   "bytes": 550,
+   "eventCount": 2,
+   "seqStart": 743,
+   "seqEnd": 744,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 137,
+   "byteStart": 233387,
+   "byteEnd": 233476,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 745,
+   "seqEnd": 745,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 138,
+   "byteStart": 233476,
+   "byteEnd": 233642,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 746,
+   "seqEnd": 746,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 139,
+   "byteStart": 233642,
+   "byteEnd": 235678,
+   "bytes": 2036,
+   "eventCount": 2,
+   "seqStart": 747,
+   "seqEnd": 748,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 140,
+   "byteStart": 235678,
+   "byteEnd": 236264,
+   "bytes": 586,
+   "eventCount": 1,
+   "seqStart": 749,
+   "seqEnd": 749,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 141,
+   "byteStart": 236264,
+   "byteEnd": 237456,
+   "bytes": 1192,
+   "eventCount": 3,
+   "seqStart": 750,
+   "seqEnd": 752,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 142,
+   "byteStart": 237456,
+   "byteEnd": 237546,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 753,
+   "seqEnd": 753,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 143,
+   "byteStart": 237546,
+   "byteEnd": 237711,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 754,
+   "seqEnd": 754,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 144,
+   "byteStart": 237711,
+   "byteEnd": 238692,
+   "bytes": 981,
+   "eventCount": 2,
+   "seqStart": 755,
+   "seqEnd": 756,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 145,
+   "byteStart": 238692,
+   "byteEnd": 239149,
+   "bytes": 457,
+   "eventCount": 2,
+   "seqStart": 757,
+   "seqEnd": 758,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 146,
+   "byteStart": 239149,
+   "byteEnd": 239239,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 759,
+   "seqEnd": 759,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 147,
+   "byteStart": 239239,
+   "byteEnd": 239406,
+   "bytes": 167,
+   "eventCount": 1,
+   "seqStart": 760,
+   "seqEnd": 760,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 148,
+   "byteStart": 239406,
+   "byteEnd": 243786,
+   "bytes": 4380,
+   "eventCount": 2,
+   "seqStart": 761,
+   "seqEnd": 762,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 149,
+   "byteStart": 243786,
+   "byteEnd": 244318,
+   "bytes": 532,
+   "eventCount": 1,
+   "seqStart": 763,
+   "seqEnd": 763,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 150,
+   "byteStart": 244318,
+   "byteEnd": 245293,
+   "bytes": 975,
+   "eventCount": 3,
+   "seqStart": 764,
+   "seqEnd": 766,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 151,
+   "byteStart": 245293,
+   "byteEnd": 245383,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 767,
+   "seqEnd": 767,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 152,
+   "byteStart": 245383,
+   "byteEnd": 245549,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 768,
+   "seqEnd": 768,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 153,
+   "byteStart": 245549,
+   "byteEnd": 249140,
+   "bytes": 3591,
+   "eventCount": 2,
+   "seqStart": 769,
+   "seqEnd": 770,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 154,
+   "byteStart": 249140,
+   "byteEnd": 250195,
+   "bytes": 1055,
+   "eventCount": 1,
+   "seqStart": 771,
+   "seqEnd": 771,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 155,
+   "byteStart": 250195,
+   "byteEnd": 252671,
+   "bytes": 2476,
+   "eventCount": 3,
+   "seqStart": 772,
+   "seqEnd": 774,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 156,
+   "byteStart": 252671,
+   "byteEnd": 252760,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 775,
+   "seqEnd": 775,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 157,
+   "byteStart": 252760,
+   "byteEnd": 252926,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 776,
+   "seqEnd": 776,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 158,
+   "byteStart": 252926,
+   "byteEnd": 254069,
+   "bytes": 1143,
+   "eventCount": 2,
+   "seqStart": 777,
+   "seqEnd": 778,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 159,
+   "byteStart": 254069,
+   "byteEnd": 257549,
+   "bytes": 3480,
+   "eventCount": 2,
+   "seqStart": 779,
+   "seqEnd": 780,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 160,
+   "byteStart": 257549,
+   "byteEnd": 257637,
+   "bytes": 88,
+   "eventCount": 1,
+   "seqStart": 781,
+   "seqEnd": 781,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 161,
+   "byteStart": 257637,
+   "byteEnd": 257803,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 782,
+   "seqEnd": 782,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 162,
+   "byteStart": 257803,
+   "byteEnd": 261772,
+   "bytes": 3969,
+   "eventCount": 2,
+   "seqStart": 783,
+   "seqEnd": 784,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 163,
+   "byteStart": 261772,
+   "byteEnd": 262312,
+   "bytes": 540,
+   "eventCount": 1,
+   "seqStart": 785,
+   "seqEnd": 785,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 164,
+   "byteStart": 262312,
+   "byteEnd": 263183,
+   "bytes": 871,
+   "eventCount": 3,
+   "seqStart": 786,
+   "seqEnd": 788,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 165,
+   "byteStart": 263183,
+   "byteEnd": 263273,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 789,
+   "seqEnd": 789,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 166,
+   "byteStart": 263273,
+   "byteEnd": 263440,
+   "bytes": 167,
+   "eventCount": 1,
+   "seqStart": 790,
+   "seqEnd": 790,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 167,
+   "byteStart": 263440,
+   "byteEnd": 266730,
+   "bytes": 3290,
+   "eventCount": 2,
+   "seqStart": 791,
+   "seqEnd": 792,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 168,
+   "byteStart": 266730,
+   "byteEnd": 267845,
+   "bytes": 1115,
+   "eventCount": 1,
+   "seqStart": 793,
+   "seqEnd": 793,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 169,
+   "byteStart": 267845,
+   "byteEnd": 274564,
+   "bytes": 6719,
+   "eventCount": 3,
+   "seqStart": 794,
+   "seqEnd": 796,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 170,
+   "byteStart": 274564,
+   "byteEnd": 274654,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 797,
+   "seqEnd": 797,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 171,
+   "byteStart": 274654,
+   "byteEnd": 274818,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 798,
+   "seqEnd": 798,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 172,
+   "byteStart": 274818,
+   "byteEnd": 276119,
+   "bytes": 1301,
+   "eventCount": 2,
+   "seqStart": 799,
+   "seqEnd": 800,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 173,
+   "byteStart": 276119,
+   "byteEnd": 276567,
+   "bytes": 448,
+   "eventCount": 2,
+   "seqStart": 801,
+   "seqEnd": 802,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 174,
+   "byteStart": 276567,
+   "byteEnd": 276657,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 803,
+   "seqEnd": 803,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 175,
+   "byteStart": 276657,
+   "byteEnd": 276822,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 804,
+   "seqEnd": 804,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 176,
+   "byteStart": 276822,
+   "byteEnd": 287849,
+   "bytes": 11027,
+   "eventCount": 2,
+   "seqStart": 805,
+   "seqEnd": 806,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 177,
+   "byteStart": 287849,
+   "byteEnd": 288565,
+   "bytes": 716,
+   "eventCount": 1,
+   "seqStart": 807,
+   "seqEnd": 807,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 178,
+   "byteStart": 288565,
+   "byteEnd": 289824,
+   "bytes": 1259,
+   "eventCount": 3,
+   "seqStart": 808,
+   "seqEnd": 810,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 179,
+   "byteStart": 289824,
+   "byteEnd": 289913,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 811,
+   "seqEnd": 811,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 180,
+   "byteStart": 289913,
+   "byteEnd": 290078,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 812,
+   "seqEnd": 812,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 181,
+   "byteStart": 290078,
+   "byteEnd": 296254,
+   "bytes": 6176,
+   "eventCount": 4,
+   "seqStart": 813,
+   "seqEnd": 816,
+   "eventTypes": [
+    "assistant/message",
+    "step/end",
+    "workspace/changes",
+    "turn/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 182,
+   "byteStart": 296254,
+   "byteEnd": 296588,
+   "bytes": 334,
+   "eventCount": 3,
+   "seqStart": 817,
+   "seqEnd": 819,
+   "eventTypes": [
+    "agent/inbox/spliced",
+    "turn/start",
+    "agent/inbox/spliced"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 183,
+   "byteStart": 296588,
+   "byteEnd": 297148,
+   "bytes": 560,
+   "eventCount": 3,
+   "seqStart": 820,
+   "seqEnd": 822,
+   "eventTypes": [
+    "step/start",
+    "user/message",
+    "user/message"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 184,
+   "byteStart": 297148,
+   "byteEnd": 297313,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 823,
+   "seqEnd": 823,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 185,
+   "byteStart": 297313,
+   "byteEnd": 299675,
+   "bytes": 2362,
+   "eventCount": 2,
+   "seqStart": 824,
+   "seqEnd": 825,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 186,
+   "byteStart": 299675,
+   "byteEnd": 300179,
+   "bytes": 504,
+   "eventCount": 1,
+   "seqStart": 826,
+   "seqEnd": 826,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 187,
+   "byteStart": 300179,
+   "byteEnd": 301194,
+   "bytes": 1015,
+   "eventCount": 3,
+   "seqStart": 827,
+   "seqEnd": 829,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 188,
+   "byteStart": 301194,
+   "byteEnd": 301283,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 830,
+   "seqEnd": 830,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 189,
+   "byteStart": 301283,
+   "byteEnd": 301447,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 831,
+   "seqEnd": 831,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 190,
+   "byteStart": 301447,
+   "byteEnd": 306005,
+   "bytes": 4558,
+   "eventCount": 2,
+   "seqStart": 832,
+   "seqEnd": 833,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 191,
+   "byteStart": 306005,
+   "byteEnd": 307576,
+   "bytes": 1571,
+   "eventCount": 1,
+   "seqStart": 834,
+   "seqEnd": 834,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 192,
+   "byteStart": 307576,
+   "byteEnd": 310415,
+   "bytes": 2839,
+   "eventCount": 3,
+   "seqStart": 835,
+   "seqEnd": 837,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 193,
+   "byteStart": 310415,
+   "byteEnd": 310504,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 838,
+   "seqEnd": 838,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 194,
+   "byteStart": 310504,
+   "byteEnd": 310670,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 839,
+   "seqEnd": 839,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 195,
+   "byteStart": 310670,
+   "byteEnd": 316961,
+   "bytes": 6291,
+   "eventCount": 2,
+   "seqStart": 840,
+   "seqEnd": 841,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 196,
+   "byteStart": 316961,
+   "byteEnd": 317803,
+   "bytes": 842,
+   "eventCount": 1,
+   "seqStart": 842,
+   "seqEnd": 842,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 197,
+   "byteStart": 317803,
+   "byteEnd": 320309,
+   "bytes": 2506,
+   "eventCount": 3,
+   "seqStart": 843,
+   "seqEnd": 845,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 198,
+   "byteStart": 320309,
+   "byteEnd": 320398,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 846,
+   "seqEnd": 846,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 199,
+   "byteStart": 320398,
+   "byteEnd": 320563,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 847,
+   "seqEnd": 847,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 200,
+   "byteStart": 320563,
+   "byteEnd": 321943,
+   "bytes": 1380,
+   "eventCount": 2,
+   "seqStart": 848,
+   "seqEnd": 849,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 201,
+   "byteStart": 321943,
+   "byteEnd": 322336,
+   "bytes": 393,
+   "eventCount": 1,
+   "seqStart": 850,
+   "seqEnd": 850,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 202,
+   "byteStart": 322336,
+   "byteEnd": 323092,
+   "bytes": 756,
+   "eventCount": 3,
+   "seqStart": 851,
+   "seqEnd": 853,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 203,
+   "byteStart": 323092,
+   "byteEnd": 323181,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 854,
+   "seqEnd": 854,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 204,
+   "byteStart": 323181,
+   "byteEnd": 323347,
+   "bytes": 166,
+   "eventCount": 1,
+   "seqStart": 855,
+   "seqEnd": 855,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 205,
+   "byteStart": 323347,
+   "byteEnd": 324706,
+   "bytes": 1359,
+   "eventCount": 2,
+   "seqStart": 856,
+   "seqEnd": 857,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 206,
+   "byteStart": 324706,
+   "byteEnd": 325110,
+   "bytes": 404,
+   "eventCount": 1,
+   "seqStart": 858,
+   "seqEnd": 858,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 207,
+   "byteStart": 325110,
+   "byteEnd": 326317,
+   "bytes": 1207,
+   "eventCount": 3,
+   "seqStart": 859,
+   "seqEnd": 861,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 208,
+   "byteStart": 326317,
+   "byteEnd": 326404,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 862,
+   "seqEnd": 862,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 209,
+   "byteStart": 326404,
+   "byteEnd": 326569,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 863,
+   "seqEnd": 863,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 210,
+   "byteStart": 326569,
+   "byteEnd": 341553,
+   "bytes": 14984,
+   "eventCount": 2,
+   "seqStart": 864,
+   "seqEnd": 865,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 211,
+   "byteStart": 341553,
+   "byteEnd": 342494,
+   "bytes": 941,
+   "eventCount": 1,
+   "seqStart": 866,
+   "seqEnd": 866,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 212,
+   "byteStart": 342494,
+   "byteEnd": 346899,
+   "bytes": 4405,
+   "eventCount": 3,
+   "seqStart": 867,
+   "seqEnd": 869,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 213,
+   "byteStart": 346899,
+   "byteEnd": 346988,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 870,
+   "seqEnd": 870,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 214,
+   "byteStart": 346988,
+   "byteEnd": 347150,
+   "bytes": 162,
+   "eventCount": 1,
+   "seqStart": 871,
+   "seqEnd": 871,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 215,
+   "byteStart": 347150,
+   "byteEnd": 350161,
+   "bytes": 3011,
+   "eventCount": 2,
+   "seqStart": 872,
+   "seqEnd": 873,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 216,
+   "byteStart": 350161,
+   "byteEnd": 350775,
+   "bytes": 614,
+   "eventCount": 1,
+   "seqStart": 874,
+   "seqEnd": 874,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 217,
+   "byteStart": 350775,
+   "byteEnd": 353457,
+   "bytes": 2682,
+   "eventCount": 3,
+   "seqStart": 875,
+   "seqEnd": 877,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 218,
+   "byteStart": 353457,
+   "byteEnd": 353546,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 878,
+   "seqEnd": 878,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 219,
+   "byteStart": 353546,
+   "byteEnd": 353711,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 879,
+   "seqEnd": 879,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 220,
+   "byteStart": 353711,
+   "byteEnd": 355230,
+   "bytes": 1519,
+   "eventCount": 2,
+   "seqStart": 880,
+   "seqEnd": 881,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 221,
+   "byteStart": 355230,
+   "byteEnd": 355693,
+   "bytes": 463,
+   "eventCount": 1,
+   "seqStart": 882,
+   "seqEnd": 882,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 222,
+   "byteStart": 355693,
+   "byteEnd": 357377,
+   "bytes": 1684,
+   "eventCount": 3,
+   "seqStart": 883,
+   "seqEnd": 885,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 223,
+   "byteStart": 357377,
+   "byteEnd": 357464,
+   "bytes": 87,
+   "eventCount": 1,
+   "seqStart": 886,
+   "seqEnd": 886,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 224,
+   "byteStart": 357464,
+   "byteEnd": 357629,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 887,
+   "seqEnd": 887,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 225,
+   "byteStart": 357629,
+   "byteEnd": 359114,
+   "bytes": 1485,
+   "eventCount": 2,
+   "seqStart": 888,
+   "seqEnd": 889,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 226,
+   "byteStart": 359114,
+   "byteEnd": 359564,
+   "bytes": 450,
+   "eventCount": 1,
+   "seqStart": 890,
+   "seqEnd": 890,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 227,
+   "byteStart": 359564,
+   "byteEnd": 364568,
+   "bytes": 5004,
+   "eventCount": 3,
+   "seqStart": 891,
+   "seqEnd": 893,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 228,
+   "byteStart": 364568,
+   "byteEnd": 364658,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 894,
+   "seqEnd": 894,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 229,
+   "byteStart": 364658,
+   "byteEnd": 364823,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 895,
+   "seqEnd": 895,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 230,
+   "byteStart": 364823,
+   "byteEnd": 371708,
+   "bytes": 6885,
+   "eventCount": 2,
+   "seqStart": 896,
+   "seqEnd": 897,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 231,
+   "byteStart": 371708,
+   "byteEnd": 372239,
+   "bytes": 531,
+   "eventCount": 2,
+   "seqStart": 898,
+   "seqEnd": 899,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 232,
+   "byteStart": 372239,
+   "byteEnd": 372329,
+   "bytes": 90,
+   "eventCount": 1,
+   "seqStart": 900,
+   "seqEnd": 900,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 233,
+   "byteStart": 372329,
+   "byteEnd": 372494,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 901,
+   "seqEnd": 901,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 234,
+   "byteStart": 372494,
+   "byteEnd": 374738,
+   "bytes": 2244,
+   "eventCount": 2,
+   "seqStart": 902,
+   "seqEnd": 903,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 235,
+   "byteStart": 374738,
+   "byteEnd": 375196,
+   "bytes": 458,
+   "eventCount": 2,
+   "seqStart": 904,
+   "seqEnd": 905,
+   "eventTypes": [
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 236,
+   "byteStart": 375196,
+   "byteEnd": 375290,
+   "bytes": 94,
+   "eventCount": 1,
+   "seqStart": 906,
+   "seqEnd": 906,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 237,
+   "byteStart": 375290,
+   "byteEnd": 375455,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 907,
+   "seqEnd": 907,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 238,
+   "byteStart": 375455,
+   "byteEnd": 382716,
+   "bytes": 7261,
+   "eventCount": 2,
+   "seqStart": 908,
+   "seqEnd": 909,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 239,
+   "byteStart": 382716,
+   "byteEnd": 383431,
+   "bytes": 715,
+   "eventCount": 1,
+   "seqStart": 910,
+   "seqEnd": 910,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 240,
+   "byteStart": 383431,
+   "byteEnd": 384650,
+   "bytes": 1219,
+   "eventCount": 3,
+   "seqStart": 911,
+   "seqEnd": 913,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 241,
+   "byteStart": 384650,
+   "byteEnd": 384739,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 914,
+   "seqEnd": 914,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 242,
+   "byteStart": 384739,
+   "byteEnd": 384904,
+   "bytes": 165,
+   "eventCount": 1,
+   "seqStart": 915,
+   "seqEnd": 915,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 243,
+   "byteStart": 384904,
+   "byteEnd": 394204,
+   "bytes": 9300,
+   "eventCount": 2,
+   "seqStart": 916,
+   "seqEnd": 917,
+   "eventTypes": [
+    "assistant/message",
+    "tool/call"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 244,
+   "byteStart": 394204,
+   "byteEnd": 394674,
+   "bytes": 470,
+   "eventCount": 1,
+   "seqStart": 918,
+   "seqEnd": 918,
+   "eventTypes": [
+    "job/registered"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 245,
+   "byteStart": 394674,
+   "byteEnd": 395444,
+   "bytes": 770,
+   "eventCount": 3,
+   "seqStart": 919,
+   "seqEnd": 921,
+   "eventTypes": [
+    "job/settled",
+    "tool/result",
+    "step/end"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 246,
+   "byteStart": 395444,
+   "byteEnd": 395533,
+   "bytes": 89,
+   "eventCount": 1,
+   "seqStart": 922,
+   "seqEnd": 922,
+   "eventTypes": [
+    "step/start"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 247,
+   "byteStart": 395533,
+   "byteEnd": 395697,
+   "bytes": 164,
+   "eventCount": 1,
+   "seqStart": 923,
+   "seqEnd": 923,
+   "eventTypes": [
+    "session-log-deepseek/delivery-accepted"
+   ],
+   "zstdFrameHasChecksum": true
+  },
+  {
+   "frame": 248,
+   "byteStart": 395697,
+   "byteEnd": 398104,
+   "bytes": 2407,
+   "eventCount": 4,
+   "seqStart": 924,
+   "seqEnd": 927,
+   "eventTypes": [
+    "assistant/message",
+    "step/end",
+    "workspace/changes",
+    "turn/end"
+   ],
+   "zstdFrameHasChecksum": true
+  }
+ ]
+}
